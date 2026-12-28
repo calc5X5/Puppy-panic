@@ -1,2 +1,2 @@
 # Puppy-panic
-Save the puppies. Avoid the creepies.
+Save the cute. Avoid the creepies.
